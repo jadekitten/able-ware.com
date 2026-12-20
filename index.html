@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Able-Ware — free, accessible software for Windows</title>
+  <meta name="description" content="Able-Ware makes free, open-source Windows apps that make games and software easier to control: TurboKey (autofire for any key or button) and KeyGrip (keyboard to Xbox controller).">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:title" content="Able-Ware — free, accessible software for Windows">
+  <meta property="og:description" content="TurboKey and KeyGrip: free, open-source tools that make games and apps easier to control.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="#apps">Apps</a></li>
+          <li><a href="#why">Why Able-Ware</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open-source Windows apps</p>
+          <h1 id="hero-title">Play and work <span class="accent">your way</span>.</h1>
+          <p class="lede">Able-Ware makes small, focused tools that make games and software easier to control — fewer repeated presses, less strain, and controls laid out the way that works for you.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="#apps">See the apps</a>
+            <a class="btn" href="https://github.com/jadekitten">Source on GitHub</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="apps" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <h2 id="apps-title">The apps</h2>
+
+        <article class="app" aria-labelledby="turbokey-title">
+          <div class="app-text">
+            <h3 id="turbokey-title">TurboKey</h3>
+            <p class="app-tag">Autofire for any key, mouse button or controller button.</p>
+            <p>Hold or tap once and TurboKey presses it for you, many times a second — in any game or app, fullscreen or windowed. Great for button-mashing, and for anyone who finds rapid repeated presses tiring or painful.</p>
+            <ul class="ticks">
+              <li>Turbo on keys, all five mouse buttons, and Xbox / DirectInput controller buttons</li>
+              <li>Hold or Toggle modes, adjustable speed and press length, as many turbo keys as you like</li>
+              <li>Per-game profiles, a master on/off hotkey, and dark or light theme</li>
+              <li>Optional virtual Xbox controller for pad-to-pad turbo, with one-click driver installs</li>
+              <li>Searchable built-in help and a tooltip on every control</li>
+            </ul>
+            <p class="actions">
+              <a class="btn btn-primary" href="https://github.com/jadekitten/TurboKey/releases/latest/download/TurboKey.exe">Download for Windows</a>
+              <a class="btn" href="https://github.com/jadekitten/TurboKey#readme">Guide &amp; source</a>
+            </p>
+            <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> · GPL-3.0-or-later · <a href="https://github.com/jadekitten/TurboKey/releases/latest">Release notes</a></p>
+          </div>
+          <figure class="shot">
+            <img src="assets/img/turbokey.png" width="1080" height="720" loading="lazy"
+                 alt="TurboKey's main window: a Global profile with a turbo key card showing the source key, Hold or Toggle mode, and speed and press-length sliders.">
+          </figure>
+        </article>
+
+        <article class="app app-flip" aria-labelledby="keygrip-title">
+          <div class="app-text">
+            <h3 id="keygrip-title">KeyGrip</h3>
+            <p class="app-tag">Turn keyboard keys into an Xbox 360 controller.</p>
+            <p>Play controller-only games with a keyboard. Every button, trigger and stick direction on a virtual Xbox 360 pad is bound to a key you choose, with a live preview so you can see exactly what the game receives.</p>
+            <ul class="ticks">
+              <li>24 rebindable controls, including all eight stick directions</li>
+              <li>Smooth analog stick ramp, from instant to gentle</li>
+              <li>Up to 40 saved profiles, saved automatically</li>
+              <li>A pause key of your choice gives your keyboard back instantly</li>
+              <li>Offline Help Center and context-aware tooltips</li>
+            </ul>
+            <p class="actions">
+              <a class="btn btn-primary" href="https://github.com/jadekitten/keygrip/releases/latest">Download for Windows</a>
+              <a class="btn" href="https://github.com/jadekitten/keygrip#readme">Guide &amp; source</a>
+            </p>
+            <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://github.com/ViGEm/ViGEmBus/releases">ViGEmBus</a> driver · no .NET install needed · GPL-3.0</p>
+          </div>
+          <figure class="shot">
+            <img src="assets/img/keygrip.png" width="1164" height="691" loading="lazy"
+                 alt="KeyGrip's main window: profiles on the left, a live controller preview in the middle, and the list of keyboard bindings for each controller button on the right.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <h2 id="why-title">Why Able-Ware</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Free, always</h3>
+            <p>No trials, no ads, no paid tiers. Every app is free to download and use.</p>
+          </li>
+          <li class="card">
+            <h3>Open source</h3>
+            <p>All code is public under the GNU GPL, so anyone can check it, learn from it or improve it.</p>
+          </li>
+          <li class="card">
+            <h3>Private</h3>
+            <p>No accounts, no telemetry. The apps don't record what you type or send anything anywhere.</p>
+          </li>
+          <li class="card">
+            <h3>Built to be easy</h3>
+            <p>Clear layouts, keyboard-friendly controls, built-in help and a plain-language tooltip on everything.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="about-title">About</h2>
+          <p>Able-Ware is made by Sara Drew (<a href="https://github.com/jadekitten">jadekitten</a>). It started with a simple goal: nobody should be shut out of a game or an app because of how they press the buttons.</p>
+          <p>Found a bug or have an idea? Open an issue on <a href="https://github.com/jadekitten/TurboKey/issues">TurboKey</a> or <a href="https://github.com/jadekitten/keygrip/issues">KeyGrip</a>.</p>
+        </div>
+        <aside class="support" aria-labelledby="support-title">
+          <h3 id="support-title">Enjoying the apps?</h3>
+          <p>They're free and always will be. If you'd like to say thanks, you can buy Sara a coffee — completely optional.</p>
+          <p><a class="btn btn-kofi" href="https://ko-fi.com/saradrew847">☕ Support on Ko-fi</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL.</p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo. Able-Ware is not affiliated with Microsoft or Nefarius Software Solutions.</p>
+    </div>
+  </footer>
+</body>
+</html>
