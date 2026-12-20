@@ -56,7 +56,8 @@ h3 { font-size: 1.35rem; }
 }
 .skip:focus { top: 1rem; }
 main:focus { outline: none; }
-section[id] { scroll-margin-top: 84px; }
+section[id], h3[id] { scroll-margin-top: 84px; }
+.about h3 { margin-top: 1.75rem; }
 
 /* header */
 .site-header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
@@ -132,4 +133,6 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
   .hero-grid, .app, .about-grid { grid-template-columns: 1fr; }
   .hero-mark { display: none; }
   .app-flip .app-text { order: 0; }
+  .site-header { position: static; }   /* the menu wraps on phones; don't let a tall sticky header cover the page */
+  section[id], h3[id] { scroll-margin-top: 0; }
 }
