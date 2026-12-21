@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share your app idea — Able-Ware</title>
+  <meta name="description" content="Able-Ware needs your app ideas! Tell us what's hard to do in games or on your computer, and we may build a free, accessible app for it.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="Able-Ware needs your app ideas!">
+  <meta property="og:description" content="Tell us what's hard to do in games or on your computer, and we may build a free, accessible app for it.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/ideas">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/#apps">Apps</a></li>
+          <li><a href="/ideas" aria-current="page">Ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Your idea could be the next Able-Ware app</p>
+          <h1 id="hero-title">Able-Ware needs your <span class="accent">app ideas!</span></h1>
+          <p class="lede">TurboKey and KeyGrip both started with a simple question: what's hard to do, and could a small app make it easier? Tell us what gets in your way, and we may build a free app for it.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="#share">Share your idea</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="prompts-title">
+      <div class="wrap">
+        <h2 id="prompts-title">Not sure where to start?</h2>
+        <p class="section-lede">You don't need a finished plan, or to know anything about programming. Any of these is a great starting point:</p>
+        <ul class="cards">
+          <li class="card">
+            <h3>"This hurts after a while"</h3>
+            <p>A game or app makes you press, hold or repeat something until it's tiring or painful.</p>
+          </li>
+          <li class="card">
+            <h3>"I can't use this control"</h3>
+            <p>A game expects a controller, a mouse, two hands or fast reactions, and you play a different way.</p>
+          </li>
+          <li class="card">
+            <h3>"I wish it just did this"</h3>
+            <p>A small, repetitive job on your computer that a simple tool could do for you.</p>
+          </li>
+          <li class="card">
+            <h3>"Something like X, but…"</h3>
+            <p>An app that almost works for you, but is too complicated, too expensive or missing one thing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="share" aria-labelledby="share-title">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="share-title">Share your idea</h2>
+          <p>Fill in as much as you like. Only the first box is needed. When you press <strong>Send my idea</strong>, your email app opens with everything filled in, ready for you to check and send to <a class="js-email" href="#share">support@able-ware.com</a>.</p>
+
+          <form class="idea-form" id="idea-form" novalidate>
+            <div class="field">
+              <label for="idea">What would you like an app to do? <span class="req-mark">(needed)</span></label>
+              <textarea id="idea" name="idea" rows="4" required aria-describedby="idea-hint idea-error"></textarea>
+              <p class="hint" id="idea-hint">For example: "Let me hold one key to keep running in any game."</p>
+              <p class="error" id="idea-error" role="alert" hidden>Please tell us your idea first.</p>
+            </div>
+
+            <div class="field">
+              <label for="hard">What's hard about it today?</label>
+              <textarea id="hard" name="hard" rows="3" aria-describedby="hard-hint"></textarea>
+              <p class="hint" id="hard-hint">Share only what you're comfortable sharing.</p>
+            </div>
+
+            <div class="field">
+              <label for="where">Which games or apps would you use it with?</label>
+              <input id="where" name="where" type="text" autocomplete="off">
+            </div>
+
+            <fieldset class="field">
+              <legend>How do you usually play or use your computer?</legend>
+              <div class="checks">
+                <label><input type="checkbox" name="input" value="Keyboard"> Keyboard</label>
+                <label><input type="checkbox" name="input" value="Mouse"> Mouse</label>
+                <label><input type="checkbox" name="input" value="Controller"> Controller</label>
+                <label><input type="checkbox" name="input" value="One hand"> One hand</label>
+                <label><input type="checkbox" name="input" value="Adaptive controller or switches"> Adaptive controller or switches</label>
+                <label><input type="checkbox" name="input" value="Voice or eye tracking"> Voice or eye tracking</label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="name">Your name or nickname <span class="req-mark">(optional)</span></label>
+              <input id="name" name="name" type="text" autocomplete="nickname">
+            </div>
+
+            <div class="field">
+              <label class="check-line"><input type="checkbox" id="credit" name="credit"> If my idea is built, you can thank me by name in the app's credits.</label>
+            </div>
+
+            <p><button class="btn btn-primary" type="submit">Send my idea</button></p>
+            <p class="hint" id="form-status" role="status"></p>
+          </form>
+        </div>
+
+        <aside class="support" aria-labelledby="what-title">
+          <h3 id="what-title">What happens next</h3>
+          <ul class="ticks">
+            <li>Sara reads every idea.</li>
+            <li>Good fits become free, open-source apps, like TurboKey and KeyGrip.</li>
+            <li>We may write back with questions, from support@able-ware.com.</li>
+            <li>We can't build everything, but every idea helps us understand what people need.</li>
+          </ul>
+          <p class="small">No email app? Just write to <strong>support@able-ware.com</strong> from any email account.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a class="js-email" href="/#contact">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo.</p>
+    </div>
+  </footer>
+
+  <script src="/ideas.js" defer></script>
+</body>
+</html>

@@ -136,3 +136,28 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
   .site-header { position: static; }   /* the menu wraps on phones; don't let a tall sticky header cover the page */
   section[id], h3[id] { scroll-margin-top: 0; }
 }
+
+/* ideas page */
+.section-lede { color: var(--muted); max-width: 60ch; margin-top: 0; }
+.idea-form { margin-top: 1.5rem; max-width: 640px; }
+.field { margin: 0 0 1.25rem; border: 0; padding: 0; }
+.field > label, .field legend { display: block; font-weight: 700; margin-bottom: .4rem; }
+.req-mark { font-weight: 400; color: var(--muted); }
+.idea-form input[type=text], .idea-form textarea {
+  width: 100%; font: inherit; color: var(--text); background: var(--bg);
+  border: 2px solid var(--border); border-radius: 10px; padding: .65rem .8rem;
+}
+.idea-form input[type=text]:focus, .idea-form textarea:focus { border-color: var(--accent-text); }
+.idea-form [aria-invalid=true] { border-color: #C7322F; }
+.hint { font-size: .95rem; color: var(--muted); margin: .35rem 0 0; }
+.error { font-size: .95rem; font-weight: 700; color: #C7322F; margin: .35rem 0 0; }
+@media (prefers-color-scheme: dark) { .error { color: #FF8A87; } .idea-form [aria-invalid=true] { border-color: #FF8A87; } }
+.checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .35rem 1rem; }
+.checks label, .check-line { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; min-height: 32px; }
+.checks input, .check-line input { width: 1.25rem; height: 1.25rem; margin-top: .2rem; accent-color: var(--blue); flex: none; }
+.idea-band { padding: 3rem 0; }
+.idea-band .card-cta { background: var(--blue); color: #fff; border-radius: var(--radius); padding: clamp(1.5rem, 4vw, 2.5rem); display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.idea-band h2 { margin: 0 0 .3rem; }
+.idea-band p { margin: 0; color: #E6EEFA; }
+.btn-light { background: #fff; color: var(--navy); border-color: #fff; }
+.btn-light:hover { border-color: var(--navy); }
