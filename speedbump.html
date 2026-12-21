@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpeedBump (prototype) — Able-Ware</title>
-  <meta name="description" content="SpeedBump is an early prototype that slows a single-player game down to 25–100% while you need it, switched on and off with a hotkey or controller button. Honest about what it can't do yet.">
+  <title>SpeedBump — Able-Ware</title>
+  <meta name="description" content="SpeedBump slows a single-player game down to 25–100% while you need it, switched on and off with a hotkey or controller button. Free and open source, and honest about what it can't do.">
   <meta name="theme-color" content="#0057B8">
   <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/able-ware.ico" sizes="any">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <meta property="og:title" content="SpeedBump (prototype): slow a game down while you need it">
-  <meta property="og:description" content="An early, honest prototype: SpeedBump slows a single-player game down so you can keep up.">
+  <meta property="og:title" content="SpeedBump: slow a game down while you need it">
+  <meta property="og:description" content="SpeedBump slows a single-player game down so you can keep up. Free and open source.">
   <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
   <meta property="og:url" content="https://able-ware.com/speedbump">
   <meta property="og:type" content="website">
@@ -34,7 +34,7 @@
           <li><a href="/combomaker">ComboMaker</a></li>
           <li><a href="/cuecatch">CueCatch</a></li>
           <li><a href="/speedbump" aria-current="page">SpeedBump</a></li>
-          <li><a href="/ideas">Submit your ideas</a></li>
+          <li><a href="/ideas">Share your ideas</a></li>
           <li><a href="/#about">About</a></li>
           <li><a href="/#contact">Contact</a></li>
           <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
@@ -47,12 +47,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow"><span class="badge-proto">Prototype</span> In development · not ready to download yet</p>
+          <p class="eyebrow">Free &amp; open source · Windows 10/11</p>
           <h1 id="hero-title">SpeedBump: <span class="accent">slows a game down</span> while you need it, so you can keep up.</h1>
           <p class="lede">Some games ask for faster reactions than everyone has. If yours are slower, because of a disability, pain, tiredness or anything else, a hard section can stop you completely. SpeedBump turns the game's speed down, just for the parts you need.</p>
           <p class="hero-actions">
-            <a class="btn btn-primary" href="#honest">Read what it can't do yet</a>
-            <a class="btn" href="#help">Help test it</a>
+            <a class="btn btn-primary" href="https://github.com/jadekitten/SpeedBump/releases/latest/download/SpeedBump.exe">Download for Windows</a>
+            <a class="btn" href="#honest">Read this first</a>
           </p>
         </div>
         <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
@@ -63,7 +63,7 @@
       <div class="wrap">
         <div class="honest-box">
           <h2 id="honest-title">Please read this first, and I'm sorry</h2>
-          <p>SpeedBump is an early prototype, and there are real limits and risks. I'd rather tell you plainly than have it let you down, or cause you trouble:</p>
+          <p>SpeedBump is new, and there are real limits and risks. I'd rather tell you plainly than have it let you down, or cause you trouble:</p>
           <ul>
             <li><strong>Single-player, offline games only.</strong> SpeedBump works by changing code inside the game while it runs, which is exactly what anti-cheat looks for. <strong>Using it with online games or games with anti-cheat could get your account banned.</strong> It refuses to connect if it sees anti-cheat files next to the game, but it can't spot every kind, so please don't rely on that.</li>
             <li><strong>It doesn't work with every game.</strong> It slows games that measure time to move things. Games that move a fixed step every frame (many older games, many emulated console games, games locked to the screen's refresh) won't slow down at all.</li>
@@ -71,16 +71,15 @@
             <li><strong>Antivirus may warn about it or block it.</strong> Getting into another program to change it is also what malware does.</li>
             <li><strong>Games run as administrator</strong> need SpeedBump run as administrator too. Games that protect themselves can't be slowed at all.</li>
             <li><strong>It's only been tested on one Windows 10 PC</strong>: with a test program, Robotron: 2084 in the MAME emulator, and Sludge Life (Steam). It hasn't been tried with a real controller yet.</li>
-            <li><strong>There's no download yet.</strong> I won't offer it until it's been tested more widely.</li>
           </ul>
-          <p>Nobody should be stopped by one hard section. SpeedBump isn't ready yet, but I'm working on it.</p>
+          <p>Nobody should be stopped by one hard section. If SpeedBump doesn't work with your game, I'm sorry: please tell me, and I'll try to fix it.</p>
         </div>
       </div>
     </section>
 
     <section class="apps" aria-labelledby="how-title">
       <div class="wrap">
-        <h2 id="how-title">What it does when it works</h2>
+        <h2 id="how-title">What it does</h2>
         <article class="app" aria-labelledby="use-title">
           <div class="app-text">
             <h3 id="use-title">Slow motion on a switch</h3>
@@ -128,9 +127,11 @@
 
     <section class="about" id="help" aria-labelledby="help-title">
       <div class="wrap">
-        <h2 id="help-title">Help make it better</h2>
-        <p>The thing that would help most is knowing <strong>which single-player games you'd want it for</strong>. If a game is too fast for you, email <a href="mailto:support@able-ware.com?subject=SpeedBump">support@able-ware.com</a> with the game's name. When there's a version worth trying, I'll say so here.</p>
-        <p>SpeedBump will be free and open source under the GNU GPL, like every Able-Ware app.</p>
+        <h2 id="help-title">Get it, and help make it better</h2>
+        <p class="actions"><a class="btn btn-primary" href="https://github.com/jadekitten/SpeedBump/releases/latest/download/SpeedBump.exe">Download for Windows</a> <a class="btn" href="https://github.com/jadekitten/SpeedBump#readme">Guide &amp; source</a></p>
+        <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> (x64) · no administrator rights needed unless the game runs as administrator · GPL-3.0 · <a href="https://github.com/jadekitten/SpeedBump/releases/latest">Release notes</a></p>
+        <p>Tell me which games work and which don't: email <a href="mailto:support@able-ware.com?subject=SpeedBump">support@able-ware.com</a> with the game's name, or open an issue on <a href="https://github.com/jadekitten/SpeedBump/issues">GitHub</a>.</p>
+        <p>SpeedBump is free and open source under the GNU GPL, like every Able-Ware app.</p>
       </div>
     </section>
   </main>
