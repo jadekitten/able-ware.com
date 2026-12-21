@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archer — Able-Ware</title>
+  <meta name="description" content="Archer lets you move with the arrow keys in games that only want W A S D (or the other way around). It switches on by itself in your chosen games. Free and open source, and honest about what it can't do.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="Archer: the arrow keys, in games that want W A S D">
+  <meta property="og:description" content="Archer lets you move with the arrow keys in games that only want W A S D. Free and open source.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/archer">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/turbokey">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch">CueCatch</a></li>
+          <li><a href="/speedbump">SpeedBump</a></li>
+          <li><a href="/archer" aria-current="page">Archer</a></li>
+          <li><a href="/ideas">Share your ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open source · Windows 10/11</p>
+          <h1 id="hero-title">Archer: <span class="accent">move with the arrow keys</span> in games that only want W A S D.</h1>
+          <p class="lede">Lots of PC games only let you move with W, A, S and D. If those keys are hard for you, because of a disability, pain, one-handed play, or because the arrow keys are simply what you can use, that can shut you out of a game. With Archer, Up presses W, Left presses A, Down presses S and Right presses D. It works the other way around too, for games that only want the arrows.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/jadekitten/Archer/releases/latest/download/Archer.exe">Download for Windows</a>
+            <a class="btn" href="#honest">Read this first</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="honest" id="honest" aria-label="Read this first">
+      <div class="wrap">
+        <div class="honest-box">
+          <p>Archer is new, and it has limits. I'd rather tell you plainly than have it let you down:</p>
+          <ul>
+            <li><strong>Games run as administrator</strong> need Archer run as administrator too, because Windows hides their keys from normal programs. Archer warns you when it sees this and has a button to restart as administrator. Starting with Windows can't start it as administrator, sorry.</li>
+            <li><strong>A few games won't notice.</strong> Archer works like other key remappers. A small number of games, mostly with anti-cheat, read the keyboard at a lower level and still see the keys you really pressed.</li>
+            <li><strong>Online games with anti-cheat</strong> may not like any program that sends keys, even one that only swaps keys you press yourself. Please check a game's rules first.</li>
+            <li><strong>While it's on everywhere, your arrow keys type letters in every app.</strong> That's why it's easiest to let Archer switch on by itself, only in your games.</li>
+            <li><strong>It's only been tested on one Windows 10 PC</strong>, by tests and by hand, and not yet with many real games.</li>
+          </ul>
+          <p>If Archer doesn't work with your game, I'm sorry: please tell me, and I'll try to fix it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does</h2>
+        <article class="app" aria-labelledby="use-title">
+          <div class="app-text">
+            <h3 id="use-title">The keys you can use, where you need them</h3>
+            <ul class="ticks">
+              <li><strong>Arrow keys → W A S D</strong>, or <strong>W A S D → arrow keys</strong>: one click to choose.</li>
+              <li><strong>Switches on by itself</strong> while one of your chosen games is in front, and off again when you switch to anything else.</li>
+              <li><strong>Switch it yourself</strong> with a hotkey (Ctrl+Alt+Z unless you change it) that works from inside games, a big on/off switch, or the tray icon by the clock.</li>
+              <li><strong>Shift stays Shift</strong>, so Shift+Up is Shift+W (often "sprint"). Ctrl and Alt are changed too, or left alone if you prefer. Windows key shortcuts always work.</li>
+              <li>An optional <strong>hold-for-normal-keys</strong> key, for a game's menus or chat.</li>
+              <li><strong>Remembers</strong> your games and settings, and can start with Windows, quietly in the tray.</li>
+            </ul>
+            <p>Nothing ever gets stuck: if Archer switches off while you're holding a key, it lets go straight away.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/archer/archer-main.png" width="744" height="1061" loading="lazy"
+                 alt="Archer's window switched on: a big on/off switch showing the W A S D keys, a status line, a list of apps that switch it on by themselves, and key settings including Which way (Arrow keys to W A S D, or W A S D to arrow keys), the Ctrl+Alt+Z hotkey, Ctrl and Alt handling, and a hold-for-normal-keys key.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Test results, as they are</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Key rules</h3>
+            <p>Both directions checked press by press, including 20,000 random presses, releases and switches each way: no key was ever left held down.</p>
+          </li>
+          <li class="card">
+            <h3>Real key presses</h3>
+            <p>Real key presses through Archer's keyboard hook into a test window arrived changed as they should (tested on the first build, W A S D to arrows).</p>
+          </li>
+          <li class="card">
+            <h3>The app</h3>
+            <p>Its window, switches, app list, hotkey and saved settings were checked through Windows' accessibility interface, the one screen readers use.</p>
+          </li>
+          <li class="card">
+            <h3>Not tested yet</h3>
+            <p>Windows 11, other PCs, many real games, and games run as administrator.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Get it, and help make it better</h2>
+        <p class="actions"><a class="btn btn-primary" href="https://github.com/jadekitten/Archer/releases/latest/download/Archer.exe">Download for Windows</a> <a class="btn" href="https://github.com/jadekitten/Archer#readme">Guide &amp; source</a></p>
+        <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> (x64) · no administrator rights needed unless a game runs as administrator · GPL-3.0 · <a href="https://github.com/jadekitten/Archer/releases/latest">Release notes</a></p>
+        <p>Tell me which games work and which don't: email <a href="mailto:support@able-ware.com?subject=Archer">support@able-ware.com</a> with the game's name, or open an issue on <a href="https://github.com/jadekitten/Archer/issues">GitHub</a>.</p>
+        <p>Archer is free and open source under the GNU GPL, like every Able-Ware app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo.</p>
+    </div>
+  </footer>
+</body>
+</html>
