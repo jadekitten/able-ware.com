@@ -15,7 +15,6 @@
   <meta property="og:url" content="https://able-ware.com/">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="combomaker.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +29,8 @@
       </a>
       <nav aria-label="Main">
         <ul class="nav">
-          <li><a href="#apps">Apps</a></li>
+          <li><a href="/turbokey">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
           <li><a href="/combomaker">ComboMaker</a></li>
           <li><a href="/cuecatch">CueCatch</a></li>
           <li><a href="#why">Why Able-Ware</a></li>
@@ -59,98 +59,51 @@
       </div>
     </section>
 
-    <section class="apps" id="apps" aria-labelledby="apps-title">
+    <section class="app-picks" id="apps" aria-labelledby="apps-title">
       <div class="wrap">
         <h2 id="apps-title">The apps</h2>
-
-        <article class="app app-fight" aria-labelledby="combomaker-title">
-          <div class="app-text">
-            <p class="app-new">New</p>
-            <h3 id="combomaker-title" class="cm-title"><img src="assets/combomaker/combomaker-logo.png" width="1600" height="520" alt="ComboMaker"></h3>
-            <p class="app-tag">One key, the whole special move. Everyone deserves a ComboBreaker!</p>
-            <p>Press one key and ComboMaker plays a fighting-game special move for you, frame by frame: Hadoken, Shoryuken, Sonic Boom, Spinning Piledriver. Can't do the motions? You're no less a player. It's a full text expander too.</p>
-            <ul class="ticks">
-              <li>Ready-made Street Fighter II and Mortal Kombat II move lists, tested in MAME</li>
-              <li>Virtual Xbox controller or keyboard keys; your real pad can play along</li>
-              <li>Moves flip automatically when your character faces the other way</li>
-              <li>Abbreviations that type whole phrases, with import from aBreevy8 and Breevy</li>
-            </ul>
-            <p class="actions">
-              <a class="btn btn-start" href="https://github.com/jadekitten/ComboMaker/releases/latest/download/ComboMaker.exe">Download for Windows</a>
-              <a class="btn" href="/combomaker">See ComboMaker</a>
-            </p>
-            <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> · GPL-3.0 · <a href="https://github.com/jadekitten/ComboMaker">Source</a></p>
-          </div>
-          <figure class="shot">
-            <img src="assets/combomaker/screenshot-moves.png" width="1140" height="740" loading="lazy"
-                 alt="ComboMaker's Games page: Street Fighter II moves, each on a number key, with the move editor beside them.">
-          </figure>
-        </article>
-
-        <article class="app app-flip" aria-labelledby="turbokey-title">
-          <div class="app-text">
-            <h3 id="turbokey-title">TurboKey</h3>
-            <p class="app-tag">Autofire for any key, mouse button or controller button.</p>
-            <p>Hold or tap once and TurboKey presses it for you, many times a second — in any game or app, fullscreen or windowed. Great for button-mashing, and for anyone who finds rapid repeated presses tiring or painful.</p>
-            <ul class="ticks">
-              <li>Turbo on keys, all five mouse buttons, and Xbox / DirectInput controller buttons</li>
-              <li>Hold or Toggle modes, adjustable speed and press length, as many turbo keys as you like</li>
-              <li>Per-game profiles, a master on/off hotkey, and dark or light theme</li>
-              <li>Optional virtual Xbox controller for pad-to-pad turbo, with one-click driver installs</li>
-              <li>Searchable built-in help and a tooltip on every control</li>
-            </ul>
-            <p class="actions">
-              <a class="btn btn-primary" href="https://github.com/jadekitten/TurboKey/releases/latest/download/TurboKey.exe">Download for Windows</a>
-              <a class="btn" href="https://github.com/jadekitten/TurboKey#readme">Guide &amp; source</a>
-            </p>
-            <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> · GPL-3.0-or-later · <a href="https://github.com/jadekitten/TurboKey/releases/latest">Release notes</a></p>
-          </div>
-          <figure class="shot">
-            <img src="assets/img/turbokey.png" width="1080" height="720" loading="lazy"
-                 alt="TurboKey's main window: a Global profile with a turbo key card showing the source key, Hold or Toggle mode, and speed and press-length sliders.">
-          </figure>
-        </article>
-
-        <article class="app" aria-labelledby="keygrip-title">
-          <div class="app-text">
-            <h3 id="keygrip-title">KeyGrip</h3>
-            <p class="app-tag">Turn keyboard keys into an Xbox 360 controller.</p>
-            <p>Play controller-only games with a keyboard. Every button, trigger and stick direction on a virtual Xbox 360 pad is bound to a key you choose, with a live preview so you can see exactly what the game receives.</p>
-            <ul class="ticks">
-              <li>24 rebindable controls, including all eight stick directions</li>
-              <li>Smooth analog stick ramp, from instant to gentle</li>
-              <li>Up to 40 saved profiles, saved automatically</li>
-              <li>A pause key of your choice gives your keyboard back instantly</li>
-              <li>Offline Help Center and context-aware tooltips</li>
-            </ul>
-            <p class="actions">
-              <a class="btn btn-primary" href="https://github.com/jadekitten/keygrip/releases/latest">Download for Windows</a>
-              <a class="btn" href="https://github.com/jadekitten/keygrip#readme">Guide &amp; source</a>
-            </p>
-            <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://github.com/ViGEm/ViGEmBus/releases">ViGEmBus</a> driver · no .NET install needed · GPL-3.0</p>
-          </div>
-          <figure class="shot">
-            <img src="assets/img/keygrip.png" width="1164" height="691" loading="lazy"
-                 alt="KeyGrip's main window: profiles on the left, a live controller preview in the middle, and the list of keyboard bindings for each controller button on the right.">
-          </figure>
-        </article>
-        <article class="app app-flip" aria-labelledby="cuecatch-title">
-          <div class="app-text">
-            <p class="app-proto">Prototype · not ready to download yet</p>
-            <h3 id="cuecatch-title">CueCatch</h3>
-            <p class="app-tag">Catches the quick-time prompt, so you don't have to.</p>
-            <p>Quick-time events can lock you out of a game if your reactions are slower. CueCatch watches for the prompt and presses the button for you, gives you one key to press, or alerts you in time.</p>
-            <p><strong>To be honest with you, and I'm sorry:</strong> it's an early prototype. It still misses a lot of prompts, it has pressed the wrong button a few times in testing, and it's only been tried in one real game. There's no download until it's more dependable.</p>
-            <p class="actions">
-              <a class="btn" href="/cuecatch">See where it's at</a>
-            </p>
-            <p class="req">Planned for Windows 10/11 · will be free and open source (GPL-3.0)</p>
-          </div>
-          <figure class="shot">
-            <img src="assets/cuecatch/cuecatch-main.png" width="1044" height="1061" loading="lazy"
-                 alt="CueCatch's main window with a test game: a live view of a green A prompt and a list of taught cues.">
-          </figure>
-        </article>
+        <ul class="app-cards">
+          <li>
+            <a class="app-card ac-turbo" href="/turbokey">
+              <img src="assets/img/turbokey.png" width="1080" height="720" loading="lazy" alt="">
+              <span class="ac-body">
+                <span class="ac-name">TurboKey</span>
+                <span class="ac-line">Autofire for any key, mouse button or controller button.</span>
+                <span class="ac-more" aria-hidden="true">See TurboKey →</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="app-card ac-grip" href="/keygrip">
+              <img src="assets/img/keygrip.png" width="1164" height="691" loading="lazy" alt="">
+              <span class="ac-body">
+                <span class="ac-name">KeyGrip</span>
+                <span class="ac-line">Turn keyboard keys into an Xbox 360 controller.</span>
+                <span class="ac-more" aria-hidden="true">See KeyGrip →</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="app-card ac-combo" href="/combomaker">
+              <img src="assets/combomaker/screenshot-moves.png" width="1140" height="740" loading="lazy" alt="">
+              <span class="ac-body">
+                <span class="ac-name">ComboMaker</span>
+                <span class="ac-line">One key, the whole special move.</span>
+                <span class="ac-more" aria-hidden="true">See ComboMaker →</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="app-card ac-cue" href="/cuecatch">
+              <img src="assets/cuecatch/cuecatch-main.png" width="1044" height="1061" loading="lazy" alt="">
+              <span class="ac-body">
+                <span class="ac-name">CueCatch <span class="ac-badge">Prototype</span></span>
+                <span class="ac-line">Catches the quick-time prompt, so you don't have to. Not ready to download yet.</span>
+                <span class="ac-more" aria-hidden="true">See where it's at →</span>
+              </span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 

@@ -169,3 +169,30 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
 .honest-box li { margin: .5rem 0; }
 .app-proto { color: #8A5A00; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; margin: 0 0 .5rem; }
 @media (prefers-color-scheme: dark) { .app-proto { color: #F2B13C; } }
+/* TurboKey and KeyGrip pages */
+.app h3.h-small { font-size: 1.35rem; margin: 1.5rem 0 .3rem; }
+.card code { overflow-wrap: anywhere; }
+/* home-page app cards: each card is one link */
+.app-picks { padding: 3.5rem 0 1rem; }
+.app-cards { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+.app-cards li { display: flex; }
+.app-card {
+  --ac: var(--blue);
+  display: flex; flex-direction: column; width: 100%; overflow: hidden;
+  background: var(--surface); color: var(--text); text-decoration: none;
+  border: 1px solid var(--border); border-top: 6px solid var(--ac); border-radius: var(--radius);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.app-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(11, 37, 69, .18); border-color: var(--ac); }
+.app-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: var(--radius); }
+.app-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--border); }
+.ac-body { display: flex; flex-direction: column; gap: .35rem; padding: 1.1rem 1.25rem 1.25rem; flex: 1; }
+.ac-name { font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
+.ac-line { color: var(--muted); }
+.ac-more { margin-top: auto; padding-top: .5rem; font-weight: 700; color: var(--accent-text); }
+.app-card:hover .ac-more { text-decoration: underline; text-underline-offset: 3px; }
+.ac-badge { display: inline-block; vertical-align: middle; padding: .1rem .5rem; border-radius: 999px; background: #8A5A00; color: #fff; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+.ac-turbo { --ac: #7C5CFF; }
+.ac-grip { --ac: #8DBF2E; }
+.ac-combo { --ac: #D3261C; }
+.ac-cue { --ac: #C27C00; }

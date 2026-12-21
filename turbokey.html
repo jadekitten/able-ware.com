@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TurboKey: autofire for any key, mouse button or controller button. Free for Windows. Able-Ware</title>
+  <meta name="description" content="TurboKey presses a key, mouse button or controller button for you many times a second, in any game or app on Windows. Hold or Toggle, per-game profiles, an optional virtual Xbox controller. Free and open source.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="TurboKey: autofire for any key, mouse button or controller button">
+  <meta property="og:description" content="Hold or tap once and TurboKey presses it for you, many times a second. Free and open-source autofire for Windows, from Able-Ware.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/turbokey">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/turbokey" aria-current="page">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch">CueCatch</a></li>
+          <li><a href="/ideas">Ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open-source · Windows 10/11</p>
+          <h1 id="hero-title">TurboKey: <span class="accent">autofire for any key</span>, mouse button or controller button.</h1>
+          <p class="lede">Hold a key, or tap it once, and TurboKey presses it for you many times a second, in any game or app, fullscreen or windowed. It's there for button-mashing, and for anyone who finds rapid repeated presses tiring or painful.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/jadekitten/TurboKey/releases/latest/download/TurboKey.exe">Download for Windows</a>
+            <a class="btn" href="https://github.com/jadekitten/TurboKey#readme">Guide &amp; source</a>
+          </p>
+          <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> · GPL-3.0-or-later · <a href="https://github.com/jadekitten/TurboKey/releases/latest">Release notes</a></p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does</h2>
+        <article class="app" aria-labelledby="keys-title">
+          <div class="app-text">
+            <h3 id="keys-title">Turbo on anything you press</h3>
+            <p>Each turbo key is one card: what you press on the left, what gets fired on the right. Click the key cap, press the key or button, and set how it fires.</p>
+            <ul class="ticks">
+              <li>Every keyboard key, all five mouse buttons, all Xbox-pad buttons and triggers, and up to 32 DirectInput buttons</li>
+              <li><strong>Hold</strong> fires while you hold it; <strong>Toggle</strong> starts with one tap and stops with the next</li>
+              <li>Speed from 1 to 30 presses a second, and how long each press lasts</li>
+              <li>Fire something else: hold Mouse 4 to rapid-fire Z, or hold ✕ to rapid-fire Space</li>
+              <li>As many turbo keys as you like, all able to fire at once</li>
+            </ul>
+            <p class="req">Nothing fires while TurboKey's own window is focused, so you can set things up safely.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/turbokey/turbokey-light.png" width="1080" height="720" loading="lazy"
+                 alt="TurboKey's main window in the light theme: a Global profile with turbo key cards for Space, Mouse 4 firing Z, and a controller A button firing X, each with speed and press sliders and Hold or Toggle.">
+          </figure>
+        </article>
+
+        <article class="app app-flip" aria-labelledby="games-title">
+          <div class="app-text">
+            <h3 id="games-title">Only where you want it</h3>
+            <ul class="ticks">
+              <li>A <strong>Global</strong> profile for every app, plus profiles that only work while a chosen game is in front</li>
+              <li>Sends hardware scan codes like a real keyboard, so exclusive-fullscreen games receive it</li>
+              <li>One master hotkey (Pause by default) turns everything on or off, even inside a fullscreen game</li>
+              <li>Runs quietly in the system tray, and can start with Windows</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img src="/assets/img/turbokey.png" width="1080" height="720" loading="lazy"
+                 alt="TurboKey's main window in the dark theme: a Global profile with a turbo key card showing the source key, Hold or Toggle mode, and speed and press-length sliders.">
+          </figure>
+        </article>
+
+        <article class="app" aria-labelledby="pads-title">
+          <div class="app-text">
+            <h3 id="pads-title">Controllers too</h3>
+            <ul class="ticks">
+              <li>Xbox (XInput) and DirectInput pads, arcade sticks and wheels</li>
+              <li>PlayStation pads through DsHidMini, DS4Windows or Steam Input</li>
+              <li>Turn a controller button into rapid key or mouse presses with no extra drivers</li>
+              <li>Optional virtual Xbox controller for true pad-to-pad turbo, with one-click driver installs (you confirm each one)</li>
+            </ul>
+            <h3 id="help-title" class="h-small">Help built in</h3>
+            <p>A searchable Help page (F1) covers everything, and every control has a tooltip that explains what it's doing right now.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/turbokey/turbokey-help.png" width="1080" height="720" loading="lazy"
+                 alt="TurboKey's Help page: a list of topics from Getting started to Administrator mode, a search box, and the Getting started steps for your first turbo key.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="honest" id="limits" aria-labelledby="limits-title">
+      <div class="wrap">
+        <div class="honest-box">
+          <h2 id="limits-title">What it can't do</h2>
+          <p>TurboKey works in most games, but not all of them. Here's what to know before you rely on it:</p>
+          <ul>
+            <li><strong>Anti-cheat can block it.</strong> Some games block or flag simulated input. TurboKey doesn't try to get around that.</li>
+            <li><strong>Check the rules for online games.</strong> Autofire can break the rules of online and competitive games. You use it at your own risk.</li>
+            <li><strong>Games only read so fast.</strong> At 60 frames a second a game can notice about 30 separate presses a second at most, and many accept fewer. If presses are missed, lower the speed.</li>
+            <li><strong>Games run as administrator</strong> need TurboKey to run as administrator too. Windows blocks normal apps from sending them input.</li>
+            <li><strong>Your real controller button still gets through.</strong> Windows can't block controller input, so the game sees your held button as well as the turbo. Pad-to-pad turbo needs two free drivers (ViGEmBus and HidHide) and a one-time setup.</li>
+            <li><strong>Only the first real Xbox-style pad</strong> is mirrored into the virtual controller. DirectInput buttons can't be re-sent as themselves; give them a key, mouse or Xbox-button output instead.</li>
+            <li><strong>Windows only</strong>, and it needs the free .NET 8 Desktop Runtime.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="good-title">
+      <div class="wrap">
+        <h2 id="good-title">Good to know</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>No installer</h3>
+            <p>One program file. Put <code>TurboKey.exe</code> anywhere and run it; it sits in the tray as a lightning bolt.</p>
+          </li>
+          <li class="card">
+            <h3>Private</h3>
+            <p>No network connections of its own, no telemetry, and nothing you type is ever stored.</p>
+          </li>
+          <li class="card">
+            <h3>Saves as you go</h3>
+            <p>Settings save automatically to one file you can back up or move: <code>%APPDATA%\TurboKey\settings.json</code>.</p>
+          </li>
+          <li class="card">
+            <h3>Clean uninstall</h3>
+            <p>Settings → Uninstall shows what it will remove and changes nothing until you confirm.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="get-help-title">
+      <div class="wrap">
+        <h2 id="get-help-title">Get help</h2>
+        <p>Stuck? The <a href="https://github.com/jadekitten/TurboKey#troubleshooting">troubleshooting table</a> covers the common problems. Or email <a href="mailto:support@able-ware.com?subject=TurboKey">support@able-ware.com</a>: say which game, which keys or buttons, and what you expected. You can also <a href="https://github.com/jadekitten/TurboKey/issues">open an issue on GitHub</a>.</p>
+        <p>TurboKey is free and open source under the GNU GPL (version 3 or later), like every Able-Ware app.</p>
+        <p class="actions">
+          <a class="btn btn-primary" href="https://github.com/jadekitten/TurboKey/releases/latest/download/TurboKey.exe">Download TurboKey</a>
+          <a class="btn" href="mailto:support@able-ware.com?subject=TurboKey">Email support</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · TurboKey is free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo. ViGEmBus, HidHide and DsHidMini are separate, optional downloads by Nefarius. Able-Ware is not affiliated with Microsoft or Nefarius Software Solutions.</p>
+    </div>
+  </footer>
+</body>
+</html>
