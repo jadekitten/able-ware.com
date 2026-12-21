@@ -155,7 +155,7 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
 .checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .35rem 1rem; }
 .checks label, .check-line { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; min-height: 32px; }
 .checks input, .check-line input { width: 1.25rem; height: 1.25rem; margin-top: .2rem; accent-color: var(--blue); flex: none; }
-.idea-band { padding: 3rem 0; }
+.idea-band { padding: 3rem 0 clamp(4rem, 8vw, 6rem); }
 .idea-band .card-cta { background: var(--blue); color: #fff; border-radius: var(--radius); padding: clamp(1.5rem, 4vw, 2.5rem); display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .idea-band h2 { margin: 0 0 .3rem; }
 .idea-band p { margin: 0; color: #E6EEFA; }
