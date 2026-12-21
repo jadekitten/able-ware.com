@@ -1,0 +1,145 @@
+/* ComboMaker page: arcade fighting-game look. Always dark, whatever the system theme. */
+.fight {
+  --flame: linear-gradient(180deg, #FFFBC8 0%, #FFE03A 28%, #FF9A00 55%, #F24A00 78%, #B81000 100%);
+  --chrome: linear-gradient(180deg, #E8F6FF 0%, #8CC8FF 45%, #1E5EF0 55%, #0A2A9A 100%);
+  --gold: #F2B82E;
+  --bg: #0D0608;
+  --surface: #1A0B0C;
+  --surface-2: #26100F;
+  --text: #FFF4E6;
+  --muted: #E5C9B8;
+  --border: #4A1E18;
+  --accent-text: #FFB347;
+  --kofi-link: #FF8A87;
+  background: radial-gradient(ellipse at 50% 0%, #3A0C06 0%, #0D0608 55%) fixed, #0D0608;
+  color: var(--text);
+  color-scheme: dark;
+}
+.fight .site-header { background: rgba(13, 6, 8, .92); border-bottom: 2px solid #5A1A0E; }
+.fight .nav a { color: var(--text); }
+.fight .nav a[aria-current=page] { color: #FFD24A; }
+.fight .nav a:hover { background: var(--surface-2); }
+.fight a { color: var(--accent-text); }
+.fight .site-footer { color: var(--muted); }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* display type: tall condensed italic caps, like arcade title cards */
+.fx-h, .fx-kicker, .fx-round, .fx-btn, .fx-card h3, .fx-grid h3 {
+  font-family: Impact, "Haettenschweiler", "Arial Narrow Bold", "Franklin Gothic Heavy", sans-serif;
+  font-weight: 400; text-transform: uppercase; letter-spacing: .03em; font-style: italic;
+}
+.fx-h {
+  font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.05;
+  background: var(--flame); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(3px 3px 0 #2A0400) drop-shadow(0 0 1px #2A0400);
+  padding-right: .15em;  /* keeps the italic last letter from clipping */
+}
+@media (forced-colors: active) { .fx-h { color: CanvasText; background: none; filter: none; } }
+.fx-round {
+  display: inline-block; margin: 0 0 .6rem; padding: .15rem .8rem; font-size: 1.05rem; letter-spacing: .12em;
+  color: #fff; background: var(--chrome); border: 2px solid #020A2E; border-radius: 4px; text-shadow: 1px 1px 0 #020A2E;
+  transform: skewX(-12deg);
+}
+
+/* hero */
+.fx-hero { padding: clamp(2rem, 6vw, 4.5rem) 0 clamp(2.5rem, 6vw, 4rem); text-align: center; }
+.fx-logo { margin: 0 auto; max-width: 900px; }
+.fx-logo img { width: 100%; filter: drop-shadow(0 12px 40px rgba(255, 90, 0, .35)); }
+.fx-kicker {
+  margin: .25rem 0 .5rem; font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  background: var(--chrome); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(2px 2px 0 #020A2E);
+}
+@media (forced-colors: active) { .fx-kicker { color: CanvasText; background: none; filter: none; } }
+.fx-lede { font-size: 1.25rem; color: var(--muted); max-width: 52ch; margin: 0 auto; }
+.fx-actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin: 1.75rem 0 1rem; }
+.fx-req { font-size: .95rem; color: var(--muted); }
+
+/* arcade buttons */
+.fx-btn {
+  display: inline-flex; align-items: center; gap: .6rem; min-height: 54px; padding: .6rem 1.6rem;
+  font-size: 1.35rem; text-decoration: none; border-radius: 10px; transform: skewX(-8deg);
+  border: 3px solid #2A0400; box-shadow: 0 5px 0 #2A0400, 0 10px 24px rgba(0, 0, 0, .5);
+  transition: transform .08s, box-shadow .08s;
+}
+.fx-btn:active { transform: skewX(-8deg) translateY(4px); box-shadow: 0 1px 0 #2A0400; }
+.fight .fx-start { background: var(--flame); color: #2A0400; text-shadow: 0 1px 0 rgba(255, 255, 255, .5); }
+.fight .fx-chrome { background: var(--chrome); color: #fff; border-color: #020A2E; box-shadow: 0 5px 0 #020A2E, 0 10px 24px rgba(0, 0, 0, .5); text-shadow: 1px 1px 0 #020A2E; }
+.fx-btn:hover { filter: brightness(1.08); }
+.blink { animation: blink 1.1s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .blink { animation: none; } .fx-btn { transition: none; } }
+
+/* sections */
+.fx-band, .fx-moves, .fx-final { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.fx-band { background: linear-gradient(180deg, rgba(255, 120, 0, .06), rgba(255, 120, 0, 0)); border-top: 2px solid #3A140E; }
+.fx-moves { background: rgba(0, 0, 0, .25); border-top: 2px solid #3A140E; }
+.fx-two { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2.5rem; align-items: center; }
+.fx-two p, .fx-band p { color: var(--muted); }
+.fx-sub { color: var(--muted); margin-top: 0; }
+.fx-shot { margin: 0; }
+.fx-shot img { border-radius: 10px; border: 3px solid var(--gold); box-shadow: 0 0 0 3px #2A0400, 0 24px 60px rgba(0, 0, 0, .6); }
+.fx-wide { margin-top: 2rem; max-width: 900px; margin-inline: auto; }
+
+/* command lists */
+.fx-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+.fx-card { background: var(--surface); border: 3px solid var(--gold); border-radius: 12px; padding: 1.25rem 1.25rem .75rem; box-shadow: 0 0 0 3px #2A0400; }
+.fx-card h3 { font-size: 1.8rem; margin: 0 0 .5rem; }
+.fx-sf h3 { color: #FFD24A; text-shadow: 2px 2px 0 #B81000; }
+.fx-mk h3 { color: #F2E6C9; text-shadow: 2px 2px 0 #5A3A00; }
+.fx-mk { border-color: #C9A040; background: linear-gradient(180deg, #1D140A, #120C08); }
+.cmd { width: 100%; border-collapse: collapse; font-size: 1.05rem; }
+.cmd thead th { text-align: left; font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding: .2rem .4rem; border-bottom: 1px solid var(--border); }
+.cmd td, .cmd tbody th { padding: .45rem .4rem; border-bottom: 1px solid rgba(255, 255, 255, .06); text-align: left; font-weight: 600; }
+.cmd tbody th { color: var(--text); }
+.cmd kbd {
+  display: inline-block; min-width: 2rem; text-align: center; padding: .1rem .4rem; border-radius: 6px;
+  background: #2E1510; border: 1px solid #6A2A1A; border-bottom-width: 3px; font: 700 1rem/1.3 "Segoe UI", system-ui, sans-serif; color: #FFE6C0;
+}
+.dir { font-size: 1.25rem; letter-spacing: .05em; color: #FFE03A; white-space: nowrap; }
+.dir small, .cmd small { font-size: .75rem; color: var(--muted); margin: 0 .2rem; letter-spacing: 0; }
+.cmd b {
+  display: inline-block; min-width: 2.2rem; text-align: center; padding: .05rem .35rem; border-radius: 999px;
+  font: 800 .85rem/1.5 "Segoe UI", system-ui, sans-serif; color: #fff; border: 2px solid rgba(0, 0, 0, .5);
+}
+.cmd b.p { background: #D3261C; }
+.cmd b.k { background: #1E5EF0; }
+.cmd b.b { background: #2E9A3A; }
+.fx-note { margin-top: 1.5rem; padding: 1rem 1.25rem; border-left: 5px solid var(--gold); background: var(--surface); border-radius: 8px; color: var(--muted); }
+.fx-note strong { color: #FFD24A; }
+
+/* feature grid */
+.fx-grid { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.1rem; }
+.fx-grid li { background: var(--surface); border: 2px solid var(--border); border-top: 5px solid #FF7A00; border-radius: 12px; padding: 1.25rem; }
+.fx-grid h3 { font-size: 1.45rem; margin: 0 0 .35rem; color: #FFD24A; }
+.fx-grid p { margin: 0; }
+.fight code { background: #2E1510; color: #FFE6C0; padding: .05rem .35rem; border-radius: 5px; font-size: .95em; }
+.fx-ticks { padding: 0; list-style: none; }
+.fx-ticks li { padding-left: 1.6rem; position: relative; margin: .4rem 0; color: var(--muted); }
+.fx-ticks li::before { content: "▶"; position: absolute; left: 0; color: #FF7A00; font-size: .85em; top: .15em; }
+
+/* finale */
+.fx-final { text-align: center; border-top: 2px solid #3A140E; background: radial-gradient(ellipse at 50% 100%, #3A0C06, transparent 70%); }
+.fx-big { font-size: clamp(2.2rem, 6vw, 4rem); }
+.fx-center { justify-content: center; }
+
+@media (max-width: 860px) {
+  .fx-two, .fx-lists { grid-template-columns: 1fr; }
+  .fx-btn { font-size: 1.15rem; }
+}
+
+/* ComboMaker card on the home page */
+.app-fight { background: radial-gradient(ellipse at 30% 0%, #3A0C06, #0D0608 70%); border: 3px solid #F2B82E; box-shadow: 0 0 0 3px #2A0400; color: #FFF4E6; }
+.app-fight .app-tag { color: #FFD24A; }
+.app-fight p, .app-fight li { color: #E5C9B8; }
+.app-fight a { color: #FFB347; }
+.app-fight .ticks li::before { border-color: #FF7A00; }
+.app-fight .req { color: #E5C9B8; }
+.app-fight .cm-title { margin: 0 0 .4rem; }
+.app-fight .cm-title img { width: min(420px, 100%); }
+.app-fight .btn { background: #1A0B0C; color: #FFF4E6; border-color: #6A2A1A; }
+.app-fight .btn:hover { border-color: #FFB347; }
+.app-fight .btn-start { background: linear-gradient(180deg, #FFE03A, #FF9A00 55%, #F24A00); color: #2A0400; border-color: #2A0400; }
+.app-fight .shot img { border: 3px solid #F2B82E; }
+.app-new { display: inline-block; font: italic 400 .95rem Impact, "Arial Narrow Bold", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: linear-gradient(180deg, #8CC8FF, #1E5EF0 55%, #0A2A9A); border: 2px solid #020A2E; padding: .05rem .6rem; border-radius: 4px; transform: skewX(-12deg); margin-bottom: .6rem; }
