@@ -161,3 +161,11 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
 .idea-band p { margin: 0; color: #E6EEFA; }
 .btn-light { background: #fff; color: var(--navy); border-color: #fff; }
 .btn-light:hover { border-color: var(--navy); }
+/* CueCatch prototype page */
+.badge-proto { display: inline-block; padding: .15rem .55rem; margin-right: .4rem; border-radius: 999px; background: #8A5A00; color: #fff; letter-spacing: .06em; }
+.honest { padding: 3rem 0 1rem; }
+.honest-box { background: var(--surface); border: 1px solid var(--border); border-left: 6px solid #C27C00; border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 2rem); }
+.honest-box h2 { margin-top: 0; }
+.honest-box li { margin: .5rem 0; }
+.app-proto { color: #8A5A00; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; margin: 0 0 .5rem; }
+@media (prefers-color-scheme: dark) { .app-proto { color: #F2B13C; } }

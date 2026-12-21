@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CueCatch (prototype) — Able-Ware</title>
+  <meta name="description" content="CueCatch is an early prototype that watches for quick-time prompts in games and presses the button for you, gives you one key to press, or alerts you. Honest about what it can't do yet.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="CueCatch (prototype): help with quick-time events">
+  <meta property="og:description" content="An early, honest prototype: CueCatch watches for quick-time prompts and presses, assists or alerts.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/cuecatch">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/#apps">Apps</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch" aria-current="page">CueCatch</a></li>
+          <li><a href="/ideas">Ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span class="badge-proto">Prototype</span> In development · not ready to download yet</p>
+          <h1 id="hero-title">CueCatch: <span class="accent">catches the quick-time prompt</span>, so you don't have to.</h1>
+          <p class="lede">Quick-time events give you a split second to press whatever button flashes up. If your reactions are slower, because of a disability, pain, fatigue or anything else, they can lock you out of the story. CueCatch watches for the prompt and helps the moment it appears.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="#honest">Read what it can't do yet</a>
+            <a class="btn" href="#help">Help test it</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="honest" id="honest" aria-labelledby="honest-title">
+      <div class="wrap">
+        <div class="honest-box">
+          <h2 id="honest-title">Please read this first, and I'm sorry</h2>
+          <p>CueCatch isn't something you can rely on yet, and I'm sorry about that. I'd rather tell you plainly than have it let you down in the middle of a game:</p>
+          <ul>
+            <li><strong>It misses prompts.</strong> In my tests it caught built-in buttons roughly 2 to 9 times out of 10 depending on the kind: Xbox and PlayStation face buttons and the D-pad most often, and triggers, stick pushes and stick clicks (L3 / R3) a lot less. A missed prompt is a failed QTE, the same as if you hadn't pressed.</li>
+            <li><strong>Very rarely, it can press the wrong button.</strong> Across hundreds of test prompts it chose the wrong one a handful of times, for example an RB bumper read as RT. Please don't use it where a wrong press would cost you something you care about.</li>
+            <li><strong>It has only been tried in one real game</strong> (Cliff Hanger, an arcade game, in the MAME emulator). Everything else was tested in a stand-in game I made. Real games draw their prompts in many ways I haven't seen yet.</li>
+            <li><strong>Windowed or borderless games only</strong>, on Windows 10/11. Exclusive full-screen games can't be watched.</li>
+            <li><strong>Single-player games only.</strong> Online games with anti-cheat may treat automatic presses as cheating.</li>
+            <li><strong>Prompts that slide around, and timing rings</strong> (press when the circle closes) aren't supported.</li>
+            <li><strong>There's no download yet.</strong> It isn't packaged, and I won't offer it until it's more dependable.</li>
+          </ul>
+          <p>Everyone deserves to see the end of the story. CueCatch isn't there yet, but I'm working on it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does when it works</h2>
+        <article class="app" aria-labelledby="modes-title">
+          <div class="app-text">
+            <h3 id="modes-title">Three ways to help</h3>
+            <ul class="ticks">
+              <li><strong>Press it for me:</strong> presses the right button the moment the prompt appears.</li>
+              <li><strong>One-key assist:</strong> a chime and a bright frame, then one key of your choice presses whatever the prompt wants.</li>
+              <li><strong>Just alert me:</strong> a chime and a frame around the button; you press it yourself.</li>
+              <li><strong>Keep help up:</strong> for prompts that only flash, the alert stays up for 1.5 seconds (you can change it).</li>
+            </ul>
+            <p class="req">Presses go to a virtual Xbox 360 controller (free ViGEmBus driver) or as keyboard keys.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/cuecatch/cuecatch-assist.png" width="1044" height="1061" loading="lazy"
+                 alt="CueCatch's window with a test game: taught cues A, B, X, Y, MASH A and HOLD B, and the help settings below with One-key assist chosen.">
+          </figure>
+        </article>
+
+        <article class="app app-flip" aria-labelledby="library-title">
+          <div class="app-text">
+            <h3 id="library-title">Buttons it knows without teaching</h3>
+            <p>CueCatch has its own drawings of common button prompts, so for these there's nothing to set up:</p>
+            <ul class="ticks">
+              <li>Xbox-style A B X Y and PlayStation-style cross, circle, square, triangle</li>
+              <li>D-pad directions, bumpers (LB RB / L1 R1) and triggers (LT RT / L2 R2)</li>
+              <li>Stick clicks (L3 / R3) and stick pushes (an arrow beside the stick)</li>
+              <li>Keyboard keys A to Z and Space (less reliable: treat as experimental)</li>
+            </ul>
+            <p>For anything else, like a game's own icons or words such as "ACTION", you can <strong>teach it at your own pace</strong>: CueCatch keeps the last 5 seconds, so after a prompt has gone you slide back to it and say which button it meant. Nothing is timed.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/cuecatch/cuecatch-main.png" width="1044" height="1061" loading="lazy"
+                 alt="CueCatch's main window: where prompts appear, with a live view of a green A prompt, and a list of taught cues with how alike each one looks right now.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Test results, as they are</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Face buttons</h3>
+            <p>Xbox / PlayStation prompts in typefaces CueCatch hadn't seen: about 88% read right offline; 21 to 29 of 30 caught live in my test game, depending on the run.</p>
+          </li>
+          <li class="card">
+            <h3>D-pad, shoulders, sticks</h3>
+            <p>D-pad about 90%; bumpers about 70%; triggers 35–70%; stick pushes and clicks about 2 in 3. Live: 21 of 30 stick clicks caught.</p>
+          </li>
+          <li class="card">
+            <h3>False alarms</h3>
+            <p>None in thousands of frames of moving scenery, and none in several minutes of watching a real game.</p>
+          </li>
+          <li class="card">
+            <h3>One real game</h3>
+            <p>Cliff Hanger flashes "ACTION" for a few hundredths of a second. Once taught, CueCatch caught 29 of 29 flashes and held each alert up for 1.5 s.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Help make it better</h2>
+        <p>The thing that would help most is knowing <strong>which games you'd want it for</strong>, and what their prompts look like. If a game has QTEs that shut you out, email <a href="mailto:support@able-ware.com?subject=CueCatch">support@able-ware.com</a> with the game's name. When there's a version worth trying, I'll say so here.</p>
+        <p>CueCatch will be free and open source under the GNU GPL, like every Able-Ware app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo. Screenshots show CueCatch with a test game made for it.</p>
+    </div>
+  </footer>
+</body>
+</html>
