@@ -123,6 +123,9 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
 .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.5rem; align-items: start; }
 .support { background: var(--surface-2); border-radius: var(--radius); padding: 1.75rem; }
 .support p { color: var(--muted); }
+.news { margin-top: 1.75rem; max-width: 60ch; padding: 1.1rem 1.4rem; border-left: 6px solid var(--blue); }
+.news p { margin: 0; }
+.news strong { color: var(--text); }
 
 /* footer */
 .site-footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .95rem; }
