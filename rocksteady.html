@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RockSteady — Able-Ware</title>
+  <meta name="description" content="RockSteady steadies your keyboard and mouse for shaky hands: it ignores accidental double presses, double-clicks and keys you brush by mistake. Free and open source, and honest about what it can't do.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="RockSteady: a steadier keyboard and mouse for shaky hands">
+  <meta property="og:description" content="RockSteady ignores accidental double presses and brushed keys. Free and open source.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/rocksteady">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/turbokey">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch">CueCatch</a></li>
+          <li><a href="/speedbump">SpeedBump</a></li>
+          <li><a href="/archer">Archer</a></li>
+          <li><a href="/holdfast">HoldFast</a></li>
+          <li><a href="/rocksteady" aria-current="page">RockSteady</a></li>
+          <li><a href="/ideas">Share your ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open source · Windows 10/11</p>
+          <h1 id="hero-title">RockSteady: <span class="accent">a steadier keyboard and mouse</span> for shaky hands.</h1>
+          <p class="lede">With a tremor, Parkinson's, or hands that shake from tiredness or cold, one press easily becomes "hhello", a click becomes a double-click, and a finger on its way to one key catches the key next to it. RockSteady quietly ignores those, so what you meant to type or click is what arrives, in every app or just the ones you choose.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/jadekitten/RockSteady/releases/latest/download/RockSteady.exe">Download for Windows</a>
+            <a class="btn" href="#honest">Read this first</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="honest" id="honest" aria-label="Read this first">
+      <div class="wrap">
+        <div class="honest-box">
+          <p>RockSteady is new, and it has limits. I'd rather tell you plainly than have it let you down:</p>
+          <ul>
+            <li><strong>Windows has similar settings built in</strong> (Filter Keys, in Settings → Accessibility → Keyboard). RockSteady adds mouse clicks, a count of what it ignored, per-app switching and an on/off hotkey. Please don't use both at once.</li>
+            <li><strong>The "brushed keys" filter makes every key arrive a little later.</strong> In fast games that may matter: leave it off, or switch RockSteady on only in some apps.</li>
+            <li><strong>It can't steady the pointer's movement</strong>, only presses and clicks. Controllers and touch screens aren't changed.</li>
+            <li><strong>Apps run as administrator</strong> need RockSteady run as administrator too, because Windows hides their keys from normal programs. RockSteady warns you when it sees this.</li>
+            <li><strong>It's only been tested on one Windows 10 PC</strong>, by automated tests, and not yet by people with tremors.</li>
+          </ul>
+          <p>If RockSteady misses presses you meant, or lets through ones you didn't, I'm sorry: please tell me, and I'll try to fix it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does</h2>
+        <article class="app" aria-labelledby="use-title">
+          <div class="app-text">
+            <h3 id="use-title">Only the presses you meant</h3>
+            <ul class="ticks">
+              <li><strong>Double presses:</strong> a second press of the same key, a moment after letting it go, is ignored. Accidental double-clicks too, while a real, slower double-click still works.</li>
+              <li><strong>Brushed keys</strong> (optional): a key only counts once you've held it a moment, so a key you catch on the way to another is ignored. Shift, Ctrl and Alt still count straight away, so shortcuts work.</li>
+              <li><strong>Repeats</strong> (optional): resting on a key types it once, not "aaaaaa".</li>
+              <li><strong>You choose how strong</strong> each filter is, with a box to try typing in, and a count of what's been ignored.</li>
+              <li><strong>On everywhere</strong>, or on by itself only in the apps you choose, with a hotkey (Ctrl+Alt+R unless you change it) to switch it. Can start with Windows.</li>
+            </ul>
+            <p>Nothing is ever left half-pressed: an app never gets a key's release without its press, even if you switch RockSteady off in the middle of one.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/rocksteady/rocksteady-main.png" width="744" height="1061" loading="lazy"
+                 alt="RockSteady's window switched on: a big on/off switch, a status line with counts of ignored presses, settings for double presses (0.1 seconds, mouse clicks too), brushed keys (0.15 seconds, Shift, Ctrl and Alt straight away) and repeats, a box to try typing in, and a list of apps.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Test results, as they are</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Filter rules</h3>
+            <p>Double presses, key chatter, brushed keys, repeats and switching off were checked press by press.</p>
+          </li>
+          <li class="card">
+            <h3>Random presses</h3>
+            <p>200 runs of 100 random presses, releases, waits and switches: every release an app got matched a press, and nothing was left held down.</p>
+          </li>
+          <li class="card">
+            <h3>The app</h3>
+            <p>Its window, switches, settings, hotkey and saved settings were checked through Windows' accessibility interface, the one screen readers use.</p>
+          </li>
+          <li class="card">
+            <h3>Not tested yet</h3>
+            <p>Use by people with tremors, Windows 11, other PCs, and apps run as administrator.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Get it, and help make it better</h2>
+        <p class="actions"><a class="btn btn-primary" href="https://github.com/jadekitten/RockSteady/releases/latest/download/RockSteady.exe">Download for Windows</a> <a class="btn" href="https://github.com/jadekitten/RockSteady#readme">Guide &amp; source</a></p>
+        <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> (x64) · no administrator rights needed · GPL-3.0 · <a href="https://github.com/jadekitten/RockSteady/releases/latest">Release notes</a></p>
+        <p>Tell me how it works for you: email <a href="mailto:support@able-ware.com?subject=RockSteady">support@able-ware.com</a>, or open an issue on <a href="https://github.com/jadekitten/RockSteady/issues">GitHub</a>.</p>
+        <p>RockSteady is free and open source under the GNU GPL, like every Able-Ware app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo.</p>
+    </div>
+  </footer>
+</body>
+</html>
