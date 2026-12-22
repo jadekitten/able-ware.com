@@ -198,3 +198,4 @@ h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.02em; }
 .ac-cue { --ac: #C27C00; }
 .ac-speed { --ac: #1597A8; }
 .ac-archer { --ac: #2F6FE0; }
+.ac-holdfast { --ac: #0E8A57; }

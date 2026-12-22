@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HoldFast — Able-Ware</title>
+  <meta name="description" content="HoldFast holds keys down for you in games: tap once to hold Shift, right-click or any key, tap again to let go. It switches on by itself in your chosen games. Free and open source, and honest about what it can't do.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="HoldFast: tap once to hold a key, tap again to let go">
+  <meta property="og:description" content="HoldFast holds keys down for you in games, so you don't have to. Free and open source.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/holdfast">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/turbokey">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch">CueCatch</a></li>
+          <li><a href="/speedbump">SpeedBump</a></li>
+          <li><a href="/archer">Archer</a></li>
+          <li><a href="/holdfast" aria-current="page">HoldFast</a></li>
+          <li><a href="/ideas">Share your ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open source · Windows 10/11</p>
+          <h1 id="hero-title">HoldFast: <span class="accent">tap once to hold a key</span>, tap again to let go.</h1>
+          <p class="lede">Lots of games make you hold a key the whole time: Shift to sprint, right-click to aim, Ctrl to crouch, W to walk. That's tiring, and it can hurt, especially with pain, low grip strength or a tremor. HoldFast holds those keys for you. Tap Shift and you keep sprinting until you tap it again.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/jadekitten/HoldFast/releases/latest/download/HoldFast.exe">Download for Windows</a>
+            <a class="btn" href="#honest">Read this first</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="honest" id="honest" aria-label="Read this first">
+      <div class="wrap">
+        <div class="honest-box">
+          <p>HoldFast is new, and it has limits. I'd rather tell you plainly than have it let you down:</p>
+          <ul>
+            <li><strong>Games run as administrator</strong> need HoldFast run as administrator too, because Windows hides their keys from normal programs. HoldFast warns you when it sees this and has a button to restart as administrator.</li>
+            <li><strong>A few games won't be fooled.</strong> Some games, mostly with anti-cheat, read the keyboard at a lower level and will notice the key is really up. HoldFast can't help with those, sorry.</li>
+            <li><strong>Online games with anti-cheat</strong> may not like programs that change your input. Please check a game's rules first.</li>
+            <li><strong>Controller buttons can't be held</strong>: Windows doesn't let normal programs change them. Keys, and the right, middle and side mouse buttons, can.</li>
+            <li><strong>The "Holding" label may not show over exclusive full-screen games.</strong> Borderless or windowed mode shows it, and the sounds work either way.</li>
+            <li><strong>It's only been tested on one Windows 10 PC</strong>, by tests and by hand, and not yet with many real games.</li>
+          </ul>
+          <p>If your game has its own "toggle" option for sprint, crouch or aim, that may work even better: please use it. And if HoldFast doesn't work with your game, I'm sorry: please tell me, and I'll try to fix it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does</h2>
+        <article class="app" aria-labelledby="use-title">
+          <div class="app-text">
+            <h3 id="use-title">Stop holding keys down</h3>
+            <ul class="ticks">
+              <li><strong>Tap once</strong> and HoldFast holds the key for you. <strong>Tap again</strong> to let go. All your other keys work as normal.</li>
+              <li><strong>Any key</strong>, plus the <strong>right, middle and side mouse buttons</strong>. The left button is never held, so clicking always works.</li>
+              <li><strong>A long press works as normal</strong> (after half a second, or a time you choose), or switch that off so every press holds.</li>
+              <li><strong>Esc lets go of everything</strong> and still opens the game's menu. Switching to another app lets go too, so nothing gets stuck.</li>
+              <li><strong>Know what's held</strong>: a small label at the top of the screen ("Holding: Left Shift"), a tick when a key is held and a lower one when it's let go.</li>
+              <li><strong>Switches on by itself</strong> in your chosen games, or with a hotkey (Ctrl+Alt+H unless you change it), a big switch or the tray icon. Can start with Windows.</li>
+            </ul>
+            <p>HoldFast never fakes a key press. It only keeps back the release of the key you tapped, and sends a release when it lets go for you.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/holdfast/holdfast-main.png" width="744" height="1061" loading="lazy"
+                 alt="HoldFast's window switched on: a big on/off switch, a status line, Your keys listing Left Shift and the right mouse button with suggestions to add Left Ctrl, W and Space, a list of apps that switch it on by themselves, and settings for the Ctrl+Alt+H hotkey and the long-press time.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Test results, as they are</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Holding rules</h3>
+            <p>Taps, long presses, auto-repeat, Esc, switching off and changing keys were checked press by press: no key was ever left held by surprise.</p>
+          </li>
+          <li class="card">
+            <h3>The app</h3>
+            <p>Its window, switches, key and app lists, hotkey and saved settings were checked through Windows' accessibility interface, the one screen readers use.</p>
+          </li>
+          <li class="card">
+            <h3>By hand</h3>
+            <p>Tried by hand on a Windows 10 PC, and it worked well.</p>
+          </li>
+          <li class="card">
+            <h3>Not tested yet</h3>
+            <p>Windows 11, other PCs, many real games, and games run as administrator.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Get it, and help make it better</h2>
+        <p class="actions"><a class="btn btn-primary" href="https://github.com/jadekitten/HoldFast/releases/latest/download/HoldFast.exe">Download for Windows</a> <a class="btn" href="https://github.com/jadekitten/HoldFast#readme">Guide &amp; source</a></p>
+        <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> (x64) · no administrator rights needed unless a game runs as administrator · GPL-3.0 · <a href="https://github.com/jadekitten/HoldFast/releases/latest">Release notes</a></p>
+        <p>Tell me which games work and which don't: email <a href="mailto:support@able-ware.com?subject=HoldFast">support@able-ware.com</a> with the game's name, or open an issue on <a href="https://github.com/jadekitten/HoldFast/issues">GitHub</a>.</p>
+        <p>HoldFast is free and open source under the GNU GPL, like every Able-Ware app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo.</p>
+    </div>
+  </footer>
+</body>
+</html>
