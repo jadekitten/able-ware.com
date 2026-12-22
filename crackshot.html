@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CrackShot — Able-Ware</title>
+  <meta name="description" content="CrackShot makes aiming steadier and easier: the mouse moves slower while you hold your aim button, and smoothing evens out shaky movement. Free and open source, and honest about what it can't do.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="CrackShot: steadier, slower aiming">
+  <meta property="og:description" content="CrackShot slows the mouse while you aim, and smooths out shaky movement. Free and open source.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/crackshot">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/turbokey">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch">CueCatch</a></li>
+          <li><a href="/speedbump">SpeedBump</a></li>
+          <li><a href="/archer">Archer</a></li>
+          <li><a href="/holdfast">HoldFast</a></li>
+          <li><a href="/rocksteady">RockSteady</a></li>
+          <li><a href="/crackshot" aria-current="page">CrackShot</a></li>
+          <li><a href="/ideas">Share your ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open source · Windows 10/11</p>
+          <h1 id="hero-title">CrackShot: <span class="accent">steadier, slower aiming</span> when you need it.</h1>
+          <p class="lede">Aiming asks for small, exact hand movements. With a tremor, weak or tired hands, or limited control, the crosshair can overshoot, wobble or jump. CrackShot slows the mouse down while you hold your aim button, so small corrections are easier, and its smoothing averages out jitter so the crosshair moves steadily.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/jadekitten/CrackShot/releases/latest/download/CrackShot.exe">Download for Windows</a>
+            <a class="btn" href="#honest">Read this first</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="honest" id="honest" aria-label="Read this first">
+      <div class="wrap">
+        <div class="honest-box">
+          <p>CrackShot is new, and it has limits. I'd rather tell you plainly than have it let you down:</p>
+          <ul>
+            <li><strong>Online games with anti-cheat</strong> may not like programs that move the mouse, even like this. Please check a game's rules first, and if you're unsure, use it in single-player games.</li>
+            <li><strong>On the Windows desktop it's most exact with "Enhance pointer precision" switched off.</strong> Games that read the mouse directly aren't affected by that setting.</li>
+            <li><strong>A very fast flick can show a tiny jitter</strong> before it settles, because the correction comes a moment after your movement.</li>
+            <li><strong>Games run as administrator</strong> need CrackShot run as administrator too. CrackShot warns you when it sees this.</li>
+            <li><strong>Pen tablets, touch screens, remote desktop and controllers aren't changed</strong>, only an ordinary mouse or touchpad.</li>
+            <li><strong>It's only been tested on one Windows 10 PC</strong>, by automated tests and on the desktop, and not yet in many games.</li>
+          </ul>
+          <p>If CrackShot doesn't work in your game, I'm sorry: please tell me which one, and I'll try to fix it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does</h2>
+        <article class="app" aria-labelledby="use-title">
+          <div class="app-text">
+            <h3 id="use-title">Aim slower, aim steadier</h3>
+            <ul class="ticks">
+              <li><strong>Precise aim:</strong> hold the right mouse button (or any button or key you choose) and the mouse moves at 40% speed, or anywhere from 20% to 80%. Let go and it's back to normal. Your right-click still reaches the game.</li>
+              <li><strong>Tap to switch</strong> (optional): tap once for precise aim and again for normal speed, with a chime each time, if holding a button is hard.</li>
+              <li><strong>Smoothing</strong> (optional): the crosshair follows your hand a moment behind, so tremor jitter is averaged away. Nothing is lost: when you stop, it lands exactly where your hand went.</li>
+              <li><strong>Try it here:</strong> a practice area in the window shows the slow-down before you use it in a game.</li>
+              <li><strong>On by itself</strong> only in the games you choose, or everywhere, with a hotkey (Ctrl+Alt+C unless you change it). Can start with Windows.</li>
+              <li><strong>Help built in:</strong> press F1 for help about whatever you're on, and every setting explains itself.</li>
+            </ul>
+            <p>CrackShot never blocks your mouse. It listens to your real movement and adds a small correcting move straight after, so games that read the mouse directly, which is most shooters, are slowed too.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/crackshot/crackshot-main.png" width="744" height="1061" loading="lazy"
+                 alt="CrackShot's window switched on: a big on/off switch, a status line saying precise aim is off, the precise aim settings (aim button: right mouse button, hold to aim, 40% speed), smoothing set to medium, a practice area, and a list of games.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Test results, as they are</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Aim maths</h3>
+            <p>Slow-down, smoothing, tap and hold were checked move by move, without ever moving the real mouse.</p>
+          </li>
+          <li class="card">
+            <h3>Random movement</h3>
+            <p>200 runs of random movement, button presses and switches: the pointer always ended exactly where the scaled movement said.</p>
+          </li>
+          <li class="card">
+            <h3>The app</h3>
+            <p>Its window, switches, settings, help, hotkey and saved settings were checked through Windows' accessibility interface, the one screen readers use.</p>
+          </li>
+          <li class="card">
+            <h3>Not tested yet</h3>
+            <p>Many games, Windows 11, other PCs, and games run as administrator.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Get it, and help make it better</h2>
+        <p class="actions"><a class="btn btn-primary" href="https://github.com/jadekitten/CrackShot/releases/latest/download/CrackShot.exe">Download for Windows</a> <a class="btn" href="https://github.com/jadekitten/CrackShot/blob/main/docs/HELP.md">User guide</a> <a class="btn" href="https://github.com/jadekitten/CrackShot#readme">Source</a></p>
+        <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> (x64) · no administrator rights needed · GPL-3.0 · <a href="https://github.com/jadekitten/CrackShot/releases/latest">Release notes</a></p>
+        <p>Tell me how it works for you: email <a href="mailto:support@able-ware.com?subject=CrackShot">support@able-ware.com</a>, or open an issue on <a href="https://github.com/jadekitten/CrackShot/issues">GitHub</a>.</p>
+        <p>CrackShot is free and open source under the GNU GPL, like every Able-Ware app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo.</p>
+    </div>
+  </footer>
+</body>
+</html>
