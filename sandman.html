@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandman — Able-Ware</title>
+  <meta name="description" content="Sandman is a sleep timer for people in bed who can't reach their PC. At the time you choose, it mutes all sound and turns the screens off, and one key press brings everything back. Free and open source.">
+  <meta name="theme-color" content="#0057B8">
+  <link rel="icon" href="/assets/able-ware-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/able-ware.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="Sandman: a sleep timer for when you can't reach your PC">
+  <meta property="og:description" content="Mutes the sound and turns the screens off at the time you choose. Free and open source.">
+  <meta property="og:image" content="https://able-ware.com/assets/able-ware-mark-512.png">
+  <meta property="og:url" content="https://able-ware.com/sandman">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Able-Ware home">
+        <picture>
+          <source srcset="/assets/able-ware-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/able-ware-logo.svg" alt="Able-Ware" width="214" height="44">
+        </picture>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="/turbokey">TurboKey</a></li>
+          <li><a href="/keygrip">KeyGrip</a></li>
+          <li><a href="/combomaker">ComboMaker</a></li>
+          <li><a href="/cuecatch">CueCatch</a></li>
+          <li><a href="/speedbump">SpeedBump</a></li>
+          <li><a href="/archer">Archer</a></li>
+          <li><a href="/holdfast">HoldFast</a></li>
+          <li><a href="/rocksteady">RockSteady</a></li>
+          <li><a href="/crackshot">CrackShot</a></li>
+          <li><a href="/punctual">Punctual</a></li>
+          <li><a href="/mousepad">MousePad</a></li>
+          <li><a href="/sandman" aria-current="page">Sandman</a></li>
+          <li><a href="/ideas">Share your ideas</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a class="nav-support" href="https://ko-fi.com/saradrew847">Say thanks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Free &amp; open source · Windows 10/11</p>
+          <h1 id="hero-title">Sandman: <span class="accent">fall asleep</span> without having to reach the PC.</h1>
+          <p class="lede">Getting comfortable in bed can take a lot of effort. Getting up again to switch off a film shouldn't be part of it. Tell Sandman when: in 45 minutes, at 11:30 pm, or every night at the same time. When the time comes, it mutes all sound and turns the screens off. In the morning, one key press or click brings them back.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/jadekitten/Sandman/releases/latest/download/Sandman.exe">Download for Windows</a>
+            <a class="btn" href="#honest">Read this first</a>
+          </p>
+        </div>
+        <img class="hero-mark" src="/assets/able-ware-mark.svg" alt="" width="220" height="220">
+      </div>
+    </section>
+
+    <section class="honest" id="honest" aria-label="Read this first">
+      <div class="wrap">
+        <div class="honest-box">
+          <p>Sandman is new, and it has limits. I'd rather tell you plainly than have it let you down:</p>
+          <ul>
+            <li><strong>It mutes everything on the PC, including alarms, calls and messages.</strong> Please don't rely on Sandman for anything your safety depends on.</li>
+            <li><strong>It hasn't been used for a whole night yet</strong>, only in short tries on one Windows 10 PC. You can try it for 10 seconds before you trust it.</li>
+            <li><strong>Turning off just one screen</strong> isn't something Windows can do. Sandman covers it in black, which may leave a faint glow.</li>
+            <li><strong>If your sound comes from the monitor</strong>, it disconnects when the screen turns off, and your sound may move to another output. Switch on Only go black to avoid that.</li>
+            <li><strong>The PC has to be awake, and Sandman running, at the time.</strong> If it misses the time by more than 2 minutes, it does nothing and says so.</li>
+            <li><strong>Films, music and games carry on silently.</strong> Sandman doesn't pause them or turn the PC off.</li>
+          </ul>
+          <p>If Sandman doesn't work with your screens or speakers, I'm sorry: please tell me, and I'll try to fix it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">What it does</h2>
+        <article class="app" aria-labelledby="use-title">
+          <div class="app-text">
+            <h3 id="use-title">Set it once, then rest</h3>
+            <ul class="ticks">
+              <li><strong>Three ways to set it</strong>: one click for common lengths, any time on the clock, or a schedule with different times on different nights.</li>
+              <li><strong>A gentle wind-down</strong>, if you want one. The sound, the brightness or both go down little by little.</li>
+              <li><strong>A warning first</strong>, with big buttons for more time or to cancel. Ctrl+Alt+B adds time too, unless you change it.</li>
+              <li><strong>It stays dark.</strong> Windows lights the screens at the slightest nudge of a mouse. Sandman keeps them black until you press a key or click.</li>
+              <li><strong>It puts things back.</strong> The sound climbs back slowly, so nothing blares. If the PC restarts in the night, your levels are put back the next time Sandman opens.</li>
+              <li><strong>It works from bed</strong>: voice assistants and phone remotes that can run a program can use commands such as <code>Sandman.exe --in 30</code>.</li>
+            </ul>
+            <p>Sandman never goes online.</p>
+          </div>
+          <figure class="shot">
+            <img src="/assets/sandman/sandman-main.png" width="744" height="1061" loading="lazy"
+                 alt="Sandman's window with the sleep time set for 4:44 PM, 45 minutes to go, and large buttons to add 10 minutes, cancel or sleep now. Below are lengths from 15 minutes to 2 hours, a time on the clock, and a weekly schedule.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Test results, as they are</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Timing and schedule</h3>
+            <p>Timers, clock changes, schedules and missed times were checked with a pretend clock, speakers and screens.</p>
+          </li>
+          <li class="card">
+            <h3>On a real PC</h3>
+            <p>In two 10-second tries, the sound muted and the screens went dark, then came back by themselves. The first one brought the sound back too loud on one output. The fix for that has only been tested with pretend speakers.</p>
+          </li>
+          <li class="card">
+            <h3>Not tested yet</h3>
+            <p>A whole night, fading on real screens and speakers, laptop brightness, really turning off a single screen, and Windows 11.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 id="help-title">Get it, and help make it better</h2>
+        <p class="actions"><a class="btn btn-primary" href="https://github.com/jadekitten/Sandman/releases/latest/download/Sandman.exe">Download for Windows</a> <a class="btn" href="https://github.com/jadekitten/Sandman#readme">Guide &amp; source</a></p>
+        <p class="req">Windows 10/11 (64-bit) · needs the free <a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 Desktop Runtime</a> (x64) · no administrator rights needed · GPL-3.0 · <a href="https://github.com/jadekitten/Sandman/releases/latest">Release notes</a></p>
+        <p>Tell me how it does with your screens and speakers: email <a href="mailto:support@able-ware.com?subject=Sandman">support@able-ware.com</a>, or open an issue on <a href="https://github.com/jadekitten/Sandman/issues">GitHub</a>.</p>
+        <p>Sandman is free and open source under the GNU GPL, like every Able-Ware app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Sara Drew · Able-Ware apps are free software under the GNU GPL. · <a href="mailto:support@able-ware.com">support@able-ware.com</a></p>
+      <p class="small">The wheelchair figure is the International Symbol of Access, redrawn for the Able-Ware logo.</p>
+    </div>
+  </footer>
+</body>
+</html>
